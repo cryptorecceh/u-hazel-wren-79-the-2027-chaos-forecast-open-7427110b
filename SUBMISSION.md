@@ -44,7 +44,12 @@ Sim judge MiniMax (GLM + DeepSeek 429 di pool gratis). Brief verbatim, format ve
 
 ## Duel pairwise 2 arah — revisi v4 (bakery vs trope / bank / landlord / port)
 
-- (runner /tmp/duel_run8.py background, results /tmp/duel_results8.json; pairs /tmp/pairs7.json; 8 games; bila v4 gagal gate juga → STOP, tidak ada submit, laporkan apa adanya)
+- v4 vs trope o1: VERDICT A (v4) margin 3. o2: VERDICT A (trope) margin None (alasan think-trace). → 1-1.
+- v4 vs bank o1: VERDICT A (v4) margin 1 ("chalkboard price doubling + baker's congratulatory remark about halved purchasing power"). o2: VERDICT A (bank) margin 1. → 1-1.
+- v4 vs landlord o1: VERDICT B (landlord) margin 2 ("'Same flat, new country' is a sharper, more repeatable line"). o2: VERDICT A (landlord) margin 2 ("The phrase 'Same flat, new country.' is crisper and more repeatable than the longer sarcasm of B"). → 0-2.
+- v4 vs port o1: VERDICT A (v4) margin None. o2: VERDICT B (v4) margin 2 ("B directly ties the crisis to a sharp price shock and wage erosion"). → 2-0.
+- **GATE v4: FAIL.** landlord 0-2, trope 1-1, bank 1-1. Batas iterasi (v4 terakhir) tercapai → **STOP. TIDAK DISUBMIT.** Repo commit fb3f4f5 (v4) dibiarkan sebagai catatan akhir; tidak ada submission id, tidak ada claim code. $0 spent.
+- Judge access semalaman: GLM-5.3-Flash (juri asli) 429 di Dahl free pool; DeepSeek Dahl 429; 100milionseek DeepSeek 403 (kunci stale); OpenRouter free semua 429. Hanya MiniMax yang menjawab, dengan alasan sering degenerate (echo instruksi / think-trace) dan verdict berbalik antar order/run — sinyal duel noise-dominated.
 
 ## Tes lokal (bukti)
 
