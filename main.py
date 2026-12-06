@@ -7,13 +7,14 @@ the 2027 economic crisis will be to /output/entry.txt.
 Pure Python standard library only — no third-party imports, no network.
 The line is one concrete scene, one specific number, and one thing a
 person would say out loud when it happens, locked into a single arc:
-trade collapses not because goods stop moving, but because nobody can
-afford to move them.
+the chalked prices double in ten weeks, the paycheck halves with
+them, and the baker congratulates you for affording less — the
+numbers interlock: $6.40 to $12.50 is a loaf becoming half a loaf.
 """
 
 import os
 
-ENTRY = "The port stacks 9,000 containers nobody can afford to unload, and the foreman shrugs, 'They're not stuck. We're broke.'"
+ENTRY = "The bakery chalked $6.40 in January and $12.50 in March, and the baker smiles, 'Congratulations - your paycheck buys half a loaf now.'"
 
 
 def main():
